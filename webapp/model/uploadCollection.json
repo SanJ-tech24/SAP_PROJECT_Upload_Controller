@@ -1,0 +1,80 @@
+
+{
+  "items": [
+    {
+      "documentId": "5082cc4d-da9f-2835-2c0a-8100ed47bcdf",
+      "fileName": "Document.txt",
+      "mimeType": "text/plain",
+      "thumbnailUrl": "",
+      "url": "resources/docs/Document.txt",
+      "attributes": [
+        { "title": "Uploaded By", "text": "J Edgar Hoover", "active": false },
+        { "title": "Uploaded On", "text": "2014-09-01", "active": false },
+        { "title": "File Size", "text": "1500", "active": false }
+      ],
+      "statuses": [{ "title": "Status", "text": "Success", "state": "Success" }],
+      "markers": [{ "type": "Locked" }],
+      "selected": false
+    },
+    {
+      "documentId": "1700ead2-3dfb-5a94-6f5c-cf1da409e028",
+      "fileName": "Third Quarter Results.ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "thumbnailUrl": "",
+      "url": "resources/docs/Third_Quarter_Results.ppt",
+      "attributes": [
+        { "title": "Uploaded By", "text": "Sean O'Connel", "active": true },
+        { "title": "Uploaded On", "text": "2014-07-29", "active": false },
+        { "title": "File Size", "text": "200", "active": false }
+      ],
+      "statuses": [{ "title": "Status", "text": "Warning", "state": "Warning" }],
+      "markers": [{ "type": "Draft" }],
+      "selected": false
+    },
+    {
+      "documentId": "34e484e4-a523-6c50-685b-e5ae66069250",
+      "fileName": "Business Plan Agenda.doc",
+      "mimeType": "application/msword",
+      "thumbnailUrl": "",
+      "url": "resources/docs/Business_Plan_Agenda.doc",
+      "attributes": [
+        { "title": "Uploaded By", "text": "Jane Burns", "active": false },
+        { "title": "Uploaded On", "text": "2014-07-28", "active": false },
+        { "title": "File Size", "text": "25", "active": false }
+      ],
+      "statuses": [{ "title": "Status", "text": "Error", "state": "Error" }],
+      "markers": [{ "type": "Draft" }, { "type": "Favorite" }, { "type": "Flagged" }],
+      "selected": false
+    },
+    {
+      "documentId": "bcc27c4d-a8ce-3ab6-e807-ec05119685a5",
+      "fileName": "Business Plan Topics.xls",
+      "mimeType": "application/vnd.ms-excel",
+      "thumbnailUrl": "",
+      "url": "resources/docs/Business_Plan_Topics.xls",
+      "attributes": [
+        { "title": "Uploaded By", "text": "John Black", "active": true },
+        { "title": "Uploaded On", "text": "2014-07-27", "active": false },
+        { "title": "File Size", "text": "3000000", "active": false }
+      ],
+      "statuses": [{ "title": "", "text": "", "state": "None" }],
+      "markers": [{}],
+      "selected": false
+    },
+    {
+      "documentId": "6b6ccd2f-e5c2-15b7-3b67-191564850063",
+      "fileName": "Instructions.pdf",
+      "mimeType": "application/pdf",
+      "thumbnailUrl": "",
+      "url": "resources/docs/Instructions.pdf",
+      "attributes": [
+        { "title": "Uploaded By", "text": "David Keane", "active": false },
+        { "title": "Uploaded On", "text": "2014-07-26", "active": false },
+        { "title": "File Size", "text": "35000", "active": false }
+      ],
+      "statuses": [{ "title": "", "text": "", "state": "None" }],
+      "markers": [{}],
+      "selected": false
+    }
+  ]
+}

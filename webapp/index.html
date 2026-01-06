@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UPLOAD COLLECTION</title>
+  <style>
+    html, body, body > div, #content { height: 100%; }
+  </style>
+
+  <!-- UI5 CDN bootstrap -->
+  https://ui5.sap.com/resources/sap-ui-core.js
+  </script>
+
+  <!-- Start component defined in manifest.json -->
+  <script>
+    sap.ui.getCore().attachInit(function () {
+      sap.ui.require(["sap/ui/core/ComponentContainer"], function (ComponentContainer) {
+        new ComponentContainer({
+          name: "app.uploadcollection",   // must match sap.app.id
+          manifest: true
+        }).placeAt("content");
+      });
+    });
+  </script>
+</head>
+<body class="sapUiBody sapUiSizeCompact" id="content"></body>
+</html>

@@ -1,0 +1,75 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "app.uploadcollection",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": { "version": "0.0.1" },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.0",
+      "toolsId": "e0328dd8-d5ab-405a-a4c4-f7b485ae782b"
+    }
+  }, 
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": { "icon": "", "favIcon": "", "phone": "", "phone@2": "", "tablet": "", "tablet@2": "" },
+    "deviceTypes": { "desktop": true, "tablet": true, "phone": true }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.143.2",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.ui.layout": {}   
+      }
+    },
+    "contentDensities": { "compact": true, "cozy": true },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": { "bundleName": "app.uploadcollection.i18n.i18n" }
+      }
+    },
+    "resources": { "css": [ { "uri": "css/style.css" } ] },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",          
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "app.uploadcollection.view",
+        "async": true,
+        "sample": {
+          "stretch": true,
+          "files": [
+            "Page.view.xml",
+            "Page.controller.js",
+            "AppSettings.fragment.xml",
+            "uploadCollection.json",
+            "manifest.json"
+          ]
+        }
+      },
+      "routes": [
+        { "name": "RoutePage", "pattern": ":?query:", "target": [ "TargetPage" ] }
+      ],
+      "targets": {
+        "TargetPage": { "id": "Page", "name": "Page" }
+      }
+    },
+    "rootView": {
+      "viewName": "app.uploadcollection.view.App", 
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}
